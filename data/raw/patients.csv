@@ -1,0 +1,51 @@
+patient_id,age,gender,admission_type,diagnosis,length_of_stay,billing_amount
+1001,45,Male,Emergency,Diabetes,5,12500
+1002,62,Female,Elective,Hypertension,3,8500
+1003,35,Male,Emergency,Asthma,4,9200
+1004,51,Female,Urgent,Diabetes,7,15800
+1005,,Male,Elective,Arthritis,2,6500
+1006,70,Female,Emergency,Hypertension,8,18200
+1007,28,Male,Urgent,Asthma,3,
+1008,45,Male,Emergency,Diabetes,5,12500
+1009,56,Female,Elective,Arthritis,6,11000
+1010,39,Male,Emergency,Diabetes,4,9800
+1011,48,Female,Urgent,Pneumonia,6,14500
+1012,66,Male,Emergency,Heart Disease,9,23500
+1013,31,Female,Elective,Migraine,2,5200
+1014,58,Male,Urgent,Hypertension,5,12600
+1015,44,Female,Emergency,Diabetes,4,11300
+1016,73,Male,Emergency,Stroke,11,29800
+1017,29,Female,Elective,Asthma,3,7600
+1018,52,Male,Urgent,Arthritis,5,10200
+1019,61,Female,Emergency,Heart Disease,8,21400
+1020,37,Male,Elective,Diabetes,2,6900
+1021,49,Female,Urgent,Pneumonia,7,15100
+1022,68,Male,Emergency,Hypertension,6,17200
+1023,42,Female,Elective,Migraine,1,4300
+1024,55,Male,Urgent,Diabetes,5,12800
+1025,33,Female,Emergency,Asthma,4,8800
+1026,47,Male,Elective,Arthritis,3,7900
+1027,64,Female,Emergency,Heart Disease,10,25500
+1028,40,Male,Urgent,Pneumonia,5,13200
+1029,59,Female,Elective,Hypertension,4,9100
+1030,27,Male,Emergency,Asthma,2,6100
+1031,53,Female,Urgent,Diabetes,6,14700
+1032,71,Male,Emergency,Stroke,12,32100
+1033,36,Female,Elective,Migraine,2,5000
+1034,60,Male,Urgent,Heart Disease,8,22300
+1035,46,Female,Emergency,Pneumonia,6,13900
+1036,34,Male,Elective,Arthritis,3,7200
+1037,57,Female,Urgent,Hypertension,5,11600
+1038,43,Male,Emergency,Diabetes,4,10700
+1039,65,Female,Emergency,Heart Disease,9,24100
+1040,30,Male,Elective,Asthma,2,6400
+1041,54,Female,Urgent,Arthritis,7,13400
+1042,72,Male,Emergency,Stroke,13,33500
+1043,41,Female,Elective,Migraine,1,4100
+1044,50,Male,Urgent,Diabetes,6,14900
+1045,32,Female,Emergency,Asthma,4,8700
+1046,63,Male,Elective,Hypertension,5,11800
+1047,47,Female,Urgent,Pneumonia,6,14200
+1048,58,Male,Emergency,Heart Disease,8,22800
+1049,,Female,Elective,Diabetes,3,8300
+1050,45,Male,Emergency,Diabetes,5,12500
